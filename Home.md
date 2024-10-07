@@ -1,1 +1,1 @@
-This wiki hosts the documentation of the HDM project. 
+This wiki hosts technical notes of the HDM project.
