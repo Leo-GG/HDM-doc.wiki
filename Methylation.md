@@ -28,13 +28,11 @@ SeSaMe is an R package, the installation and use seems straightforward:
 - Build the cahe (?)
 	- ```sesameDataCache()```
 - Then run the whole pipeline to get the beta values
-	- ~~Load the manifest for EPICv2
-	- ~~```mft_base = sesameDataGet("EPICv2.address")$ordering```
 	- Point to EPICv2 manifest
 		- ```addr = sesameAnno_buildAddressFile("https://github.com/zhou-lab/InfiniumAnnotationV1/raw/main/EPICv2/hg38.tsv.gz")```
 		- (same as downloading the data and reading it, but pointing to url is recommended...)
 	- Use the recommended pre-processing setting QCDPB
-		- ~~ ```betas = openSesame(idat_dir, prep='QCDPB', BPPARAM = BiocParallel::MulticoreParam(2), manifest=addr)```
+		- ~~```betas = openSesame(idat_dir, prep='QCDPB', BPPARAM = BiocParallel::MulticoreParam(2), manifest=addr)```~~
 		- ```betas = openSesame(idat_dir, prep='QC', BPPARAM = BiocParallel::MulticoreParam(2), manifest=addr)```
 	- Get QC values also using openSeSame
 		- ```qcs = openSesame(idat_dir, prep="", func=sesameQC_calcStats, manifest=addr)```
@@ -46,6 +44,6 @@ SeSaMe is an R package, the installation and use seems straightforward:
 - Preprocessing applied
 	- Q - mask probes of poor design
 	- C - Infer channel for Infinium-I probes
-	- ~~ D - Dye bias correction (non-linear)
-	- ~~ P - pOOBAH, detection p-value masking using oob
-	- ~~ B - noob, background subtraction using oob
+	- ~~D - Dye bias correction (non-linear)~~
+	- ~~P - pOOBAH, detection p-value masking using oob~~
+	- ~~B - noob, background subtraction using oob~~
