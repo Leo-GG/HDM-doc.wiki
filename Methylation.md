@@ -47,3 +47,11 @@ SeSaMe is an R package, the installation and use seems straightforward:
 	- ~~D - Dye bias correction (non-linear)~~
 	- ~~P - pOOBAH, detection p-value masking using oob~~
 	- ~~B - noob, background subtraction using oob~~
+
+# Prospectivo
+
+# Piloto
+
+# Retrospectivo
+
+This modality is not included in the retrospective study.
