@@ -48,6 +48,11 @@ SeSaMe is an R package, the installation and use seems straightforward:
 	- ~~P - pOOBAH, detection p-value masking using oob~~
 	- ~~B - noob, background subtraction using oob~~
 
+## Further analysis 
+There is a Python suite of packages called [methylsuite](https://life-epigenetics-methylprep.readthedocs-hosted.com/en/latest/), but like [shinyEPICO](https://bioconductor.org/packages/devel/bioc/vignettes/shinyepico/inst/doc/shiny_epico.html), it doesn't support EPICv2 yet. 
+
+
+
 # Prospectivo
 
 # Piloto
