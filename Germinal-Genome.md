@@ -32,4 +32,8 @@ The output data from the scanner are intensity data files (.idat), which can be 
 	- Load SNP data from ClinVar, match RsIDs
 	- Store filtered GT table and probe metadata
 
+# Prospectivo
 
+# Piloto
+
+# Retrospectivo
