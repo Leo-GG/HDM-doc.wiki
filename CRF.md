@@ -14,4 +14,10 @@ We have data for the 6 patients.
 
 # Retrospectivo
 
-The data is collected in Excel files from the different hospitals. We do not have data from all the hospitals, and the format might be different between sites. 
+The data is collected in Excel files from the different hospitals. We do not have data from all the hospitals, and the format may vary between hospitals, specifically in the number of attributes recorded and their descriptive names. 
+
+So far data has been gathered from the sites:
+
+* Hospital de Fuenlabrada (Madrid), with 8 patients
+* Hospital de Bellvitge / IDIBELL Institut (Barcelona), with 21 patients
+* Hospital de Valencia, with 11 patients
