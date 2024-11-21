@@ -13,7 +13,7 @@ It is possible to do functional/pathway analysis by mapping reads to proteins/fu
 - The pipeline was ran on CNIO's cluster, Sunbeam scripts and config files are there
 - I ran Sunbeam with default parameters (e.g. k-mer lenght=35, minimizer length=31...)
 
-I uploaded the output of Bracken as *counts* (number of reads assigned to a given taxon) and *abundances* (relative abundance of reads of a given taxa in the ensemble of a sample).
+I uploaded the output of Bracken as **counts** (number of reads assigned to a given taxon) and **abundances** (relative abundance of reads of a given taxa in the ensemble of a sample).
 
 ## Technical notes
 
